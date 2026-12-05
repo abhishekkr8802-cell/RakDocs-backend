@@ -91,7 +91,8 @@
 <!-- ═══ PERFORMANCE ═══════════════════════════════════════════ -->
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link rel="dns-prefetch" href="https://rakdocs-backend-production.up.railway.app"/>
+<link rel="preconnect" href="https://rakdocs-backend-1.onrender.com" crossorigin/>
+<link rel="dns-prefetch" href="https://rakdocs-backend-1.onrender.com"/>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
 <style>
 :root {
@@ -252,7 +253,7 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--border); pa
     <a href="/">Home</a>
     <a href="/#tools">All Tools</a>
   </div>
-  <a href="https://play.google.com/store" class="nav-cta">📱 Get App</a>
+  <a href="/#tools" class="nav-cta">⚡ All 9 Tools</a>
 </nav>
 
 <div class="breadcrumb">
@@ -413,7 +414,7 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--border); pa
 <script>
 const TOOL_TYPE = 'bank-statement-to-excel';
 const TOOL_TO = 'XLSX';
-const BACKEND_URL = 'https://rakdocs-backend-production.up.railway.app';
+const BACKEND_URL = 'https://rakdocs-backend-1.onrender.com';
 
 let selectedFile = null;
 let convertedBlob = null;
@@ -536,6 +537,5 @@ function toggleFaq(btn) {
 fetch(`${BACKEND_URL}/health`).catch(() => {});
 </script>
 
-<script>(function(s){s.dataset.zone='10955073',s.src='https://n6wxm.com/vignette.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
 </body>
 </html>
